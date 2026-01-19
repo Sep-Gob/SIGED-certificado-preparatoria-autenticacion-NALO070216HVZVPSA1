@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-NALO070216HVZVPSA1
+NALO070216HVZVPSA1
